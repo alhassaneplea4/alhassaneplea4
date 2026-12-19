@@ -1,7 +1,7 @@
 
 ## Screenshots
 
-![App Screenshot](https://dummyimage.com/968x400?text=https://drive.google.com/file/d/15dm2v_fhOj_agynrncWMiCdHku8oIn6D/view?usp=sharing)
+![App Screenshot](https://drive.google.com/file/d/15dm2v_fhOj_agynrncWMiCdHku8oIn6D/view?usp=sharing)
 
 
 # Salut, je suis Elhadj
