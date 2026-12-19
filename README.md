@@ -1,43 +1,32 @@
+name: Update streak stats
 
-## Screenshots
+on:
+  schedule:
+    - cron: "0 3 * * *" # Run every day at 03:00
+  push:
+    paths:
+      - ".github/workflows/streak-stats.yml" # Run any time this file is modified
+  workflow_dispatch: # Run manually from the Actions tab
 
-![App Screenshot](https://drive.google.com/file/d/15dm2v_fhOj_agynrncWMiCdHku8oIn6D/view?usp=sharing)
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
+    steps:
+      - uses: actions/checkout@v7
 
-# Salut, je suis Elhadj
+      - name: Generate streak stats
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=tokyonight&disable_animations=true&locale=fr
+          path: profile/streak.svg
 
-Développeur Full Stack & Mobile passionné par la conception d'expériences numériques uniques. Mon objectif est de transformer vos visions en réalités digitales percutantes et intuitives, alliant performance technique, sécurité et accessibilité pour garantir une expérience utilisateur optimale sur tous les supports.
-
-
-
-
-## Authors
-
-- [@alhassaneplea4](https://www.github.com/alhassaneplea4)
-
-
-## Badges
-
-Add badges from somewhere like: [shields.io](https://shields.io/)
-
-[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
-[![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
-[![AGPL License](https://img.shields.io/badge/license-AGPL-blue.svg)](http://www.gnu.org/licenses/agpl-3.0)
-
-
-## Features
-
-- Light/dark mode toggle
-- Live previews
-- Fullscreen mode
-- Cross platform
-
-
-## Feedback
-
-If you have any feedback, please reach out to us at fake@fake.com
-
-
-## 🚀 About Me
-I'm a full stack developer...
-
+      - name: Commit streak stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/streak.svg
+          git commit -m "Update streak stats" || exit 0
+          git push
