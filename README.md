@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**alhassaneplea4/alhassaneplea4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Screenshots
 
-Here are some ideas to get you started:
+![App Screenshot](https://dummyimage.com/468x300?text=https://drive.google.com/file/d/15dm2v_fhOj_agynrncWMiCdHku8oIn6D/view?usp=drive_link)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+# Salut, je suis Elhadj
+
+Développeur Full Stack & Mobile passionné par la conception d'expériences numériques uniques. Mon objectif est de transformer vos visions en réalités digitales percutantes et intuitives, alliant performance technique, sécurité et accessibilité pour garantir une expérience utilisateur optimale sur tous les supports.
+
+
+
+
+## Authors
+
+- [@alhassaneplea4](https://www.github.com/alhassaneplea4)
+
+
+## Badges
+
+Add badges from somewhere like: [shields.io](https://shields.io/)
+
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
+[![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
+[![AGPL License](https://img.shields.io/badge/license-AGPL-blue.svg)](http://www.gnu.org/licenses/agpl-3.0)
+
+
+## Features
+
+- Light/dark mode toggle
+- Live previews
+- Fullscreen mode
+- Cross platform
+
+
+## Feedback
+
+If you have any feedback, please reach out to us at fake@fake.com
+
+
+## 🚀 About Me
+I'm a full stack developer...
+
